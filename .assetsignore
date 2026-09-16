@@ -1,0 +1,8 @@
+node_modules/
+netlify/
+package.json
+package-lock.json
+netlify.toml
+SECURE-AUTOMATION-SETUP.md
+command-center.html
+login.html
